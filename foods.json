@@ -1,0 +1,144 @@
+{
+    "foods": [
+        {
+            "id": 1,
+            "name": "Margherita Pizza",
+            "category": "Italian",
+            "type": "Vegetarian",
+            "calories": 270,
+            "nutrients": {
+                "protein": "18g",
+                "carbs": "35g",
+                "fat": "10g"
+            },
+            "price_in_inr": 200,
+            "available": false
+        },
+        {
+            "id": 2,
+            "name": "Grilled Chicken Sandwich",
+            "category": "American",
+            "type": "Non-Vegetarian",
+            "calories": 420,
+            "nutrients": {
+                "protein": "35g",
+                "carbs": "40g",
+                "fat": "14g"
+            },
+            "price_in_inr": 249,
+            "available": true
+        },
+        {
+            "id": 3,
+            "name": "Paneer Butter Masala",
+            "category": "Indian",
+            "type": "Vegetarian",
+            "calories": 320,
+            "nutrients": {
+                "protein": "15g",
+                "carbs": "22g",
+                "fat": "18g"
+            },
+            "price_in_inr": 220,
+            "available": true
+        },
+        {
+            "id": 4,
+            "name": "Chicken Biryani",
+            "category": "Indian",
+            "type": "Non-Vegetarian",
+            "calories": 580,
+            "nutrients": {
+                "protein": "32g",
+                "carbs": "65g",
+                "fat": "18g"
+            },
+            "price_in_inr": 260,
+            "available": true
+        },
+        {
+            "id": 5,
+            "name": "Caesar Salad",
+            "category": "Salad",
+            "type": "Vegetarian",
+            "calories": 190,
+            "nutrients": {
+                "protein": "8g",
+                "carbs": "12g",
+                "fat": "10g"
+            },
+            "price_in_inr": 180,
+            "available": true
+        },
+        {
+            "id": 6,
+            "name": "Sushi Platter",
+            "category": "Japanese",
+            "type": "Non-Vegetarian",
+            "calories": 400,
+            "nutrients": {
+                "protein": "20g",
+                "carbs": "55g",
+                "fat": "10g"
+            },
+            "price_in_inr": 550,
+            "available": false
+        },
+        {
+            "id": 7,
+            "name": "Veg Hakka Noodles",
+            "category": "Chinese",
+            "type": "Vegetarian",
+            "calories": 350,
+            "nutrients": {
+                "protein": "9g",
+                "carbs": "52g",
+                "fat": "11g"
+            },
+            "price_in_inr": 190,
+            "available": true
+        },
+        {
+            "id": 8,
+            "name": "Beef Burger",
+            "category": "American",
+            "type": "Non-Vegetarian",
+            "calories": 650,
+            "nutrients": {
+                "protein": "38g",
+                "carbs": "45g",
+                "fat": "30g"
+            },
+            "price_in_inr": 320,
+            "available": true
+        },
+        {
+            "id": 9,
+            "name": "Masala Dosa",
+            "category": "South Indian",
+            "type": "Vegetarian",
+            "calories": 210,
+            "nutrients": {
+                "protein": "6g",
+                "carbs": "30g",
+                "fat": "8g"
+            },
+            "price_in_inr": 120,
+            "available": true
+        },
+        {
+            "id": 10,
+            "name": "Falafel Wrap",
+            "category": "Middle Eastern",
+            "type": "Vegetarian",
+            "calories": 290,
+            "nutrients": {
+                "protein": "12g",
+                "carbs": "35g",
+                "fat": "10g"
+            },
+            "price_in_inr": 200,
+            "available": true
+        }
+    ]
+}
