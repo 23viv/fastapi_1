@@ -23,7 +23,7 @@ class Food(BaseModel):
     price_in_inr: Annotated[int, Field(ge=0, description="Price in Indian Rupees")]
     available: Annotated[bool, Field(description="Availability status")]
 
-class UpdateNutrients(BaseModel):
+class UpdateNutrients(BaseModel): # Used for the UPDATE 
     protein: Optional[str] = None
     carbs: Optional[str] = None
     fat: Optional[str] = None
@@ -73,7 +73,7 @@ def get_food(food_id: int = Path(..., description="Get food item by ID")):
             return food
     raise HTTPException(status_code=404, detail="FOOD NOT FOUND")
 
-@app.post("/create")
+@app.post("/create") # Endpoint used to create a new food item
 def create_food(food: Food):
     data = load_data()
     
@@ -120,7 +120,7 @@ def update_food(food_id: int, food_update: UpdateFood):
 
     raise HTTPException(status_code=404, detail="Food not found")
 
-@app.delete("/delete/{food_id}")
+@app.delete("/delete/{food_id}") # Endpoint used to delete 
 def delete_food(food_id: int):
     data = load_data()
 
